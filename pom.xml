@@ -6,7 +6,7 @@
 
     <groupId>me.settings</groupId>
     <artifactId>Settings</artifactId>
-    <version>1.0</version>
+    <version>2.2</version>
     <packaging>jar</packaging>
 
     <properties>
@@ -33,10 +33,16 @@
 
     <build>
         <finalName>Settings</finalName>
+        <sourceDirectory>${project.basedir}</sourceDirectory>
         <resources>
             <resource>
-                <directory>src/main/resources</directory>
-                <filtering>false</filtering>
+                <directory>${project.basedir}</directory>
+                <includes>
+                    <include>plugin.yml</include>
+                    <include>config.yml</include>
+                    <include>quests.yml</include>
+                    <include>rules.yml</include>
+                </includes>
             </resource>
         </resources>
     </build>
