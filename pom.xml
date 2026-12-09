@@ -33,17 +33,5 @@
 
     <build>
         <finalName>Settings</finalName>
-        <sourceDirectory>${project.basedir}</sourceDirectory>
-        <resources>
-            <resource>
-                <directory>${project.basedir}</directory>
-                <includes>
-                    <include>plugin.yml</include>
-                    <include>config.yml</include>
-                    <include>quests.yml</include>
-                    <include>rules.yml</include>
-                </includes>
-            </resource>
-        </resources>
     </build>
 </project>
